@@ -1,0 +1,8 @@
+# only README.md and assets/*.svg are published
+preview.html
+tools/
+designs/
+concepts/
+variants/
+assets/art/
+__pycache__/
